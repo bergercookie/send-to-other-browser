@@ -53,6 +53,7 @@ BROWSERS: dict[str, tuple[str, tuple[str, ...]]] = {
         ("google-chrome", "google-chrome-stable", "com.google.Chrome"),
     ),
     "chromium": ("Chromium", ("chromium", "chromium-browser", "org.chromium.Chromium")),
+    "thorium": ("Thorium", ("thorium", "thorium-browser")),
     "brave": ("Brave", ("brave-browser", "brave", "com.brave.Browser")),
     "edge": (
         "Microsoft Edge",

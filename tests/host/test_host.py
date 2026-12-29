@@ -343,7 +343,7 @@ def test_install_and_uninstall() -> None:
         assert not (dest / "send_to_other_browser.json").exists()
 
 
-@pytest.mark.parametrize("browser", ["chrome", "chromium", "vivaldi"])
+@pytest.mark.parametrize("browser", ["chrome", "chromium", "thorium", "vivaldi"])
 def test_install_chromium_native_manifest(browser: str) -> None:
     with tempfile.TemporaryDirectory() as d:
         dest = Path(d) / "nmh"
@@ -355,7 +355,7 @@ def test_install_chromium_native_manifest(browser: str) -> None:
         assert "allowed_extensions" not in manifest
 
 
-@pytest.mark.parametrize("browser", ["chrome", "chromium", "vivaldi"])
+@pytest.mark.parametrize("browser", ["chrome", "chromium", "thorium", "vivaldi"])
 def test_install_chromium_native_manifest_debug(browser: str) -> None:
     with tempfile.TemporaryDirectory() as d:
         dest = Path(d) / "nmh"
