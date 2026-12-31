@@ -1,8 +1,8 @@
 # Send to Other Browser
 
-A Firefox, Zen Browser, LibreWolf, Chrome, Chromium, and Vivaldi extension that sends the URLs of
+A Firefox, Zen Browser, LibreWolf, Chrome, Chromium, Thorium, and Vivaldi extension that sends the URLs of
 your selected tabs to another browser (Firefox, Zen Browser, LibreWolf, Vivaldi, Google Chrome,
-Chromium, Brave, Edge) running on the same Linux machine.
+Chromium, Thorium, Brave, Edge) running on the same Linux machine.
 
 Browser extensions cannot start other programs, so there are two parts:
 
@@ -20,7 +20,7 @@ The native host requires Linux and Python 3; it has no third-party Python depend
 2. Download the native-host archive from the
    [GitHub releases](https://github.com/bergercookie/firefox-send-to-other-browser/releases),
    extract it, and run the included installer. It registers the host for Firefox, Zen Browser,
-   LibreWolf, Google Chrome, Chromium, and Vivaldi under their standard per-user Linux configuration
+   LibreWolf, Google Chrome, Chromium, Thorium, and Vivaldi under their standard per-user Linux configuration
    paths.
 
 > [!WARNING]
@@ -47,7 +47,7 @@ able to start the native-messaging host.
 | Firefox | ✅ | ✅ | ❓ | ✅ Conditional; see [Snap Firefox](#snap-firefox) | ❌ |
 | Zen Browser | ✅ | ✅ | ❓ | ❌ | ❌ |
 | LibreWolf | ✅ | ✅ | ✅ | ❌ | ❌ |
-| Chrome / Chromium | ✅ | ✅ | ❓ | ❌ | ❌ |
+| Chrome / Chromium / Thorium | ✅ | ✅ | ❓ | ❌ | ❌ |
 | Vivaldi | ✅ | ✅ | ❓ | ❌ | ❌ |
 
 Firefox is the only supported Snap **sender**, using Ubuntu's patched native-messaging portal.
@@ -55,7 +55,7 @@ Sandboxed Flatpak browsers cannot discover or execute this native host, and othe
 not provide the required portal integration.
 
 Supported destination browsers are Firefox, Zen Browser, LibreWolf, Vivaldi, Google Chrome,
-Chromium, Brave, and Microsoft Edge. Native packages and tarball/manual installations are supported
+Chromium, Thorium, Brave, and Microsoft Edge. Native packages and tarball/manual installations are supported
 as destinations. The host can also launch known Flatpak exports and Snap launchers when they are
 visible on the host system; that does not make those sandboxed builds supported as senders.
 
@@ -79,7 +79,7 @@ their regular executables, common `/opt` and per-user installations, and the Fla
 Select tabs (ctrl/shift-click), click the toolbar button, and pick a browser. Alternatively,
 right-click a tab and choose *Send to …*.
 
-From Chrome, Chromium, or Vivaldi, Firefox appears as **Mozilla Firefox** when its executable is
+From Chrome, Chromium, Thorium, or Vivaldi, Firefox appears as **Mozilla Firefox** when its executable is
 installed. From Firefox, Firefox itself is hidden from the destination list; Chromium-family
 browsers remain available.
 

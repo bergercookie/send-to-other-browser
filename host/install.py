@@ -32,6 +32,7 @@ BROWSER_DESTINATIONS = {
     "librewolf": Path(".librewolf/native-messaging-hosts"),
     "chrome": Path(".config/google-chrome/NativeMessagingHosts"),
     "chromium": Path(".config/chromium/NativeMessagingHosts"),
+    "thorium": Path(".config/thorium/NativeMessagingHosts"),
     "vivaldi": Path(".config/vivaldi/NativeMessagingHosts"),
 }
 GECKO_BROWSERS = {"firefox", "zen", "librewolf"}
